@@ -1,0 +1,3 @@
+D:/SpidyDB/build/CMakeFiles/SpidyDB.dir
+D:/SpidyDB/build/CMakeFiles/edit_cache.dir
+D:/SpidyDB/build/CMakeFiles/rebuild_cache.dir

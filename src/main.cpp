@@ -20,7 +20,7 @@ return s;
 }
 
 int main() {
- Database db;
+ Database db("data/data.log");
     std::cout << "Welcome to SpidyDB!\n";
 
     std::string line;

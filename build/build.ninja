@@ -60,6 +60,14 @@ build CMakeFiles/SpidyDB.dir/src/Database.cpp.obj: CXX_COMPILER__SpidyDB_unscann
   OBJECT_FILE_DIR = CMakeFiles\SpidyDB.dir\src
   TARGET_SUPPORT_DIR = CMakeFiles\SpidyDB.dir
 
+build CMakeFiles/SpidyDB.dir/src/StorageEngine.cpp.obj: CXX_COMPILER__SpidyDB_unscanned_ D$:/SpidyDB/src/StorageEngine.cpp || cmake_object_order_depends_target_SpidyDB
+  DEP_FILE = CMakeFiles\SpidyDB.dir\src\StorageEngine.cpp.obj.d
+  FLAGS = -std=c++20 -Wall -Wextra -Wpedantic
+  INCLUDES = -ID:/SpidyDB/include
+  OBJECT_DIR = CMakeFiles\SpidyDB.dir
+  OBJECT_FILE_DIR = CMakeFiles\SpidyDB.dir\src
+  TARGET_SUPPORT_DIR = CMakeFiles\SpidyDB.dir
+
 
 # =============================================================================
 # Link build statements for EXECUTABLE target SpidyDB
@@ -68,7 +76,7 @@ build CMakeFiles/SpidyDB.dir/src/Database.cpp.obj: CXX_COMPILER__SpidyDB_unscann
 #############################################
 # Link the executable SpidyDB.exe
 
-build SpidyDB.exe: CXX_EXECUTABLE_LINKER__SpidyDB_ CMakeFiles/SpidyDB.dir/src/main.cpp.obj CMakeFiles/SpidyDB.dir/src/Database.cpp.obj
+build SpidyDB.exe: CXX_EXECUTABLE_LINKER__SpidyDB_ CMakeFiles/SpidyDB.dir/src/main.cpp.obj CMakeFiles/SpidyDB.dir/src/Database.cpp.obj CMakeFiles/SpidyDB.dir/src/StorageEngine.cpp.obj
   LINK_LIBRARIES = -lkernel32 -luser32 -lgdi32 -lwinspool -lshell32 -lole32 -loleaut32 -luuid -lcomdlg32 -ladvapi32
   OBJECT_DIR = CMakeFiles\SpidyDB.dir
   POST_BUILD = cd .
